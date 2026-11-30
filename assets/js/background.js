@@ -5,9 +5,7 @@ function retrieved(results) {
             id: searchEngine.name,
             title: searchEngine.name,
             contexts: ["selection"],
-            icons: {
-                "16": searchEngine.favIconUrl,
-            }
+            ...(searchEngine.favIconUrl && { icons: { "16": searchEngine.favIconUrl } })
         });
     }
     browser.contextMenus.refresh();
