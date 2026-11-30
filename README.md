@@ -4,6 +4,13 @@ A Firefox extension to search for selected text from the context menu using the 
 
 [View extension on Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/right-click-search/)
 
+## Usage
+
+Select some text, right-click it, and pick a search engine. Results open in a new tab.
+
+- Shift-click an engine to open the results in a new window.
+- Ctrl-click (Cmd-click on macOS) to open them in a background tab.
+
 ## Compatability
 
 This add-on requires Firefox version 63 or later.
