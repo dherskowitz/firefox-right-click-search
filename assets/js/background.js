@@ -9,7 +9,8 @@ function retrieved(results) {
         browser.contextMenus.create({
             id: searchEngine.name,
             parentId: "__root",
-            title: searchEngine.name,
+            // A single & marks an access key and is not displayed.
+            title: searchEngine.name.replace(/&/g, "&&"),
             contexts: ["selection"],
             ...(searchEngine.favIconUrl && { icons: { "16": searchEngine.favIconUrl } })
         });
