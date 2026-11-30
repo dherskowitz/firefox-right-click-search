@@ -29,6 +29,8 @@ browser.contextMenus.onClicked.addListener(function (info, tab) {
     search(info.selectionText, info.menuItemId);
 })
 
-browser.contextMenus.onShown.addListener(function () {
-    browser.search.get().then(retrieved);
+browser.contextMenus.onShown.addListener(function (info) {
+    if (info.contexts.includes("selection")) {
+        browser.search.get().then(retrieved);
+    }
 })
