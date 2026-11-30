@@ -7,6 +7,11 @@
         "48": "assets/img/Icon-48.png",
         "96": "assets/img/Icon-96.png"
     },
+    "browser_specific_settings": {
+        "gecko": {
+            "strict_min_version": "111.0"
+        }
+    },
     "permissions": ["search","contextMenus"],
     "background": {
         "scripts": ["./assets/js/background.js"]
